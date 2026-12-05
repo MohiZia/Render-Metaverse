@@ -121,6 +121,7 @@ jobs:
             scripts/render_short.py
             scripts/render_profiles.py
             scripts/story_renderer.py
+            scripts/video_finalize.py
             scripts/kids_music.py
             scripts/sfx.py
             scripts/html_video
